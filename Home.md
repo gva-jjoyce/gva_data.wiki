@@ -1,0 +1,12 @@
+# Road Map
+
+## Goals for next version (0.3)
+
+- For rerunning 'snapshot' datasets, an option to clear-down previous data
+- Automatic library documentation creation from docstrings
+
+
+## Goals for version 1.0 (work in progress)
+
+- Stable Multi-Threading and Multi-Processing Reader implementation
+- Data asset automatic documentation and search
