@@ -11,3 +11,4 @@
 
 - Stable Multi-Threading and Multi-Processing Reader implementation
 - Data asset automatic documentation and search
+- SQL Interface for querying data
